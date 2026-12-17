@@ -67,14 +67,16 @@ class Fixtures(object):
                         }
                     ],
                 },
-                'payment_methods': {
-                    'type': 'bank_account',
-                    'bank_account': {
-                        'account_number': '123456789',
-                        'routing_number': '036001808',
-                        'account_type': 'checking',
-                    },
-                },
+                'payment_methods': [
+                    {
+                        'type': 'bank_account',
+                        'bank_account': {
+                            'account_number': '123456789',
+                            'routing_number': '036001808',
+                            'account_type': 'checking',
+                        },
+                    }
+                ],
             }
         )
         return processing_account

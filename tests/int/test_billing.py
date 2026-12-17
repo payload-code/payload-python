@@ -15,7 +15,7 @@ def billing_schedule(processing_account, customer_account):
         type="subscription",
         customer_id=customer_account.id,
         processing_id=processing_account.id,
-        charges=pl.BillingCharge(type="option_1", amount=39.99),
+        charges=[pl.BillingCharge(type="option_1", amount=39.99)],
     )
 
     return billing_schedule
