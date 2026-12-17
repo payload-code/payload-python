@@ -174,3 +174,19 @@ class ProcessingRule(ARMObject):
 
 class ProcessingSettings(ARMObject):
     __spec__ = {'object': 'processing_settings'}
+
+
+class Dispute(ARMObject):
+    __spec__ = {'object': 'dispute'}
+
+
+class DisputeStage(ARMObject):
+    __spec__ = {'object': 'dispute_stage'}
+
+
+class DisputeResponse(ARMObject):
+    __spec__ = {'object': 'dispute_response'}
+
+
+class DisputeAttachment(ARMObject):
+    __spec__ = {'object': 'dispute_attachment'}
